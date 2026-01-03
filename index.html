@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock, Compass & Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Compass Widget - Top Right Corner -->
+        <div class="compass-container">
+            <div class="compass">
+                <div class="compass-face">
+                    <div class="compass-needle" id="compassNeedle"></div>
+                    <div class="compass-markings">
+                        <div class="marking marking-n">N</div>
+                        <div class="marking marking-e">E</div>
+                        <div class="marking marking-s">S</div>
+                        <div class="marking marking-w">W</div>
+                    </div>
+                </div>
+                <div class="compass-heading" id="compassHeading">--°</div>
+            </div>
+        </div>
+
+        <!-- Clock Display -->
+        <div class="clock-container">
+            <div class="clock" id="clock">
+                <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+            </div>
+            <div class="date" id="date"></div>
+        </div>
+
+        <!-- Timer Section -->
+        <div class="timer-container">
+            <div class="timer-mode-selector">
+                <button class="mode-btn active" id="stopwatchModeBtn">Stopwatch</button>
+                <button class="mode-btn" id="countdownModeBtn">Countdown</button>
+            </div>
+
+            <!-- Stopwatch Mode -->
+            <div class="timer-mode" id="stopwatchMode">
+                <div class="timer-display" id="stopwatchDisplay">00:00.000</div>
+                <div class="timer-controls">
+                    <button class="timer-btn" id="stopwatchStart">Start</button>
+                    <button class="timer-btn" id="stopwatchStop" disabled>Stop</button>
+                    <button class="timer-btn" id="stopwatchReset">Reset</button>
+                </div>
+            </div>
+
+            <!-- Countdown Mode -->
+            <div class="timer-mode hidden" id="countdownMode">
+                <div class="timer-input-section">
+                    <label for="countdownInput">Set Time (MM:SS):</label>
+                    <input type="text" id="countdownInput" placeholder="05:00" value="05:00">
+                </div>
+                <div class="timer-display" id="countdownDisplay">05:00.000</div>
+                <div class="timer-controls">
+                    <button class="timer-btn" id="countdownStart">Start</button>
+                    <button class="timer-btn" id="countdownStop" disabled>Stop</button>
+                    <button class="timer-btn" id="countdownReset">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
